@@ -71,6 +71,18 @@ button.go:hover{filter:brightness(1.08)}
 .bar strong{font-family:var(--display);font-size:1.1rem}
 .bar p{margin:6px 0 0;opacity:.92}
 footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem}
+.menu-link{display:inline-block;margin-top:10px;font-weight:600;color:var(--pine);text-decoration:underline}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .menu-link,:root:not([data-theme="light"]) .rg-sub,:root:not([data-theme="light"]) .rg-sub-h{color:var(--gold)}}
+.rg-menu{margin:44px 0 0;scroll-margin-top:16px}
+.rg-menu h2{text-align:center;font-size:1.8rem;margin:0 0 4px}
+.rg-sub{text-align:center;color:var(--pine);letter-spacing:2px;font-size:.8rem;font-weight:600;margin-bottom:22px}
+.rg-card{background:var(--surface);border:1px solid var(--gold);border-radius:14px;padding:18px 20px;margin-bottom:18px}
+.rg-card h3{margin:0 0 4px;font-family:var(--display);font-size:1.05rem;letter-spacing:1px;border-bottom:2px solid var(--gold);padding-bottom:6px}
+.rg-item{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px dotted var(--line)}
+.rg-item:last-child{border-bottom:none}
+.rg-item small{display:block;font-size:.82rem;color:var(--muted);margin-top:2px}
+.rg-price{font-weight:700;white-space:nowrap;background:var(--gold);color:#101A33;padding:2px 10px;border-radius:999px;font-size:.9rem}
+.rg-sub-h{font-weight:700;margin:12px 0 0;color:var(--pine);font-size:.85rem;letter-spacing:1px}
 </style>
 </head>
 <body>
@@ -87,6 +99,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem}
   <div class="rule">
     <strong>Minimum spend: 5 USD each</strong>
     <p>To be eligible for the promotion, every group member must spend at least 5 USD.</p>
+    <a class="menu-link" href="#menu">View the festive menu ↓</a>
   </div>
 
   <form id="f" novalidate>
@@ -122,6 +135,48 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem}
     <pre id="summary"></pre>
     <button type="button" id="copy">Copy booking</button>
     <button type="button" id="again">New booking</button>
+  </section>
+
+  <section class="rg-menu" id="menu">
+    <h2>Festive Menu</h2>
+    <div class="rg-sub">ROYAL PARKS &amp; GARDENS</div>
+
+    <div class="rg-card">
+      <h3>STARTERS</h3>
+      <div class="rg-item"><span>Tender chicken livers in creamy peri-peri sauce</span><span class="rg-price">$4</span></div>
+      <div class="rg-item"><span>Juicy chicken breast strips, golden crumbed, served with sweet chilli dip</span><span class="rg-price">$4</span></div>
+      <div class="rg-item"><span>Spring rolls filled with seasoned vegetables</span><span class="rg-price">$4</span></div>
+    </div>
+
+    <div class="rg-card">
+      <h3>MAIN COURSE: THE GRILL &amp; THE LAKE</h3>
+      <div class="rg-item"><span>Grilled Pork Chop</span><span class="rg-price">$10</span></div>
+      <div class="rg-item"><span>Royal King T-Bone</span><span class="rg-price">$10</span></div>
+      <div class="rg-item"><span>Garden’s Flame Quarter Chicken</span><span class="rg-price">$6</span></div>
+      <div class="rg-item"><span>Family Feast Platter <small>For 2-3 people</small></span><span class="rg-price">$15</span></div>
+      <div class="rg-item"><span>Bream Fillet</span><span class="rg-price">$12</span></div>
+      <div class="rg-item"><span>Crispy Hake &amp; Chips</span><span class="rg-price">$12</span></div>
+      <div class="rg-item"><span>Sticky Pork Spare Ribs</span><span class="rg-price">$15</span></div>
+      <div class="rg-item"><span>Chicken Envelope <small>Chicken breasts stuffed with mixed veggies and cheese</small></span><span class="rg-price">$10</span></div>
+    </div>
+
+    <div class="rg-card">
+      <h3>DESSERTS</h3>
+      <div class="rg-item"><span>Garden fresh fruit paradise</span><span class="rg-price">$3</span></div>
+      <div class="rg-item"><span>Choco lava dream</span><span class="rg-price">$3</span></div>
+      <div class="rg-item"><span>Royal cream</span><span class="rg-price">$3</span></div>
+    </div>
+
+    <div class="rg-card">
+      <h3>BRAAI FESTS</h3>
+      <div class="rg-item"><span>Mega braai</span><span class="rg-price">$30</span></div>
+      <div class="rg-item"><span>Mean mixed braai</span><span class="rg-price">$17</span></div>
+      <div class="rg-sub-h">ROYAL FLAME FEST</div>
+      <div class="rg-item"><span>350g Pork, veggies, gravy and sadza / chips</span><span class="rg-price">$6</span></div>
+      <div class="rg-item"><span>350g Beef stir-fry, veggies, gravy and sadza / chips</span><span class="rg-price">$7</span></div>
+      <div class="rg-item"><span>350g Sausage, veggies, gravy and sadza / chips</span><span class="rg-price">$7</span></div>
+      <div class="rg-item"><span>Garden Fire Roast</span><span class="rg-price">$12</span></div>
+    </div>
   </section>
 
   <div class="bar">
